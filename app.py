@@ -1,4 +1,4 @@
 a = 4
-b = 6
+b = 7
 sum = a + b
 print("Sum = ", sum)
